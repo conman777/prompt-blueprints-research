@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+type: dataset
+message: "Cite the dated data snapshot and the primary sources for any rows you use."
+title: "Prompt Blueprints research data — Gemini identifiers and AI study measurements, 23 December 2026"
+authors:
+  - name: "Prompt Blueprints"
+version: "2026.12.23"
+date-released: "2026-12-23"
+url: "https://github.com/conman777/prompt-blueprints-research/releases/tag/v2026.12.23"
+keywords:
+  - model identifiers
+  - release dates
+  - benchmark interpretation
+  - research methods

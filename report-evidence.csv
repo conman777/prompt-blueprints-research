@@ -1,0 +1,5 @@
+Topic,Measured event,Numerator,Denominator,Percent,Measure,Primary evidence,Prompt Blueprints
+Gestalt,Preference for Gestalt across all its votes,378,423,89.4,Votes involving Gestalt,https://contralabs.com/research/frontier-design-benchmark,https://promptblueprints.tech/leaks/gestalt-stealth-model-frontier-design-benchmark/
+Gestalt,Preference for Gestalt against human reference designs,20,28,71.4,Votes in the direct comparison subset,https://contralabs.com/research/frontier-design-benchmark,https://promptblueprints.tech/leaks/gestalt-stealth-model-frontier-design-benchmark/
+ChatGPT memory,Preceding message with an explicit memory request detected,84,2050,4.1,Memory entries,https://arxiv.org/html/2602.01450v2,https://promptblueprints.tech/ai-reports/chatgpt-memory-study-what-the-viral-96-figure-actually-measures/
+ChatGPT memory,Preceding message without a detected explicit memory request,1966,2050,95.9,Memory entries,https://arxiv.org/html/2602.01450v2,https://promptblueprints.tech/ai-reports/chatgpt-memory-study-what-the-viral-96-figure-actually-measures/

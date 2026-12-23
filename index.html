@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Checking the Gemini IDs · Prompt Blueprints</title><style>
+:root{color-scheme:light dark;--paper:#faf9f6;--ink:#16252c;--muted:#4f6069;--a:#075e80;--rule:#c7d1d0;--tag:#e4edeb}
+@media(prefers-color-scheme:dark){:root{--paper:#132129;--ink:#eff4f3;--muted:#b9cccf;--a:#88d4eb;--rule:#3f555e;--tag:#243840}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header,main,footer{max-width:62rem;margin:auto;padding-inline:clamp(1rem,5vw,3rem)}
+header{padding-block:1.6rem 0}.brand{font-size:1.08rem;font-weight:750;letter-spacing:-.03em}.bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.6rem;border-bottom:2px solid var(--ink);padding-bottom:.8rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem;font-size:.88rem}.edition,article>p:first-of-type{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}article{padding-top:2.7rem}a{color:var(--a);text-underline-offset:.21em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.034em;line-height:1.09;font-weight:500;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5.4vw,3.9rem);max-width:25ch;margin:0}h2{font-size:clamp(1.55rem,3.5vw,2rem);margin:2.2rem 0 .85rem}p{max-width:74ch}
+article>p:nth-of-type(2){font-size:1.14em}code{font: .88em/1.55 ui-monospace,monospace;overflow-wrap:anywhere;background:var(--tag);padding:.08em .18em}
+table{border-spacing:0;border-collapse:collapse;table-layout:fixed;width:100%;font-size:.9rem;text-align:left;font-variant-numeric:tabular-nums;margin:1.5rem 0}th,td{padding:.78rem .5rem;border-bottom:1px solid var(--rule);vertical-align:top}th{border-top:1.8px solid var(--ink);color:var(--muted);font-size:.8rem}th:first-child{width:32%}th:nth-child(2){width:12%}th:nth-child(3){width:24%}
+article+article{margin-top:2.9rem;border-top:2px solid var(--ink)}footer{padding-block:1.5rem 2.8rem;font-size:.94rem}
+@media screen and (max-width:660px){body{font-size:16px}article{padding-top:1.8rem}table,tbody,tr,td{display:block}table{border-top:1px solid var(--rule)}th{display:none}tr{padding:.9rem 0;border-bottom:1px solid var(--rule)}td{display:grid;grid-template-columns:36% minmax(0,1fr);gap:.25rem;border:none;padding:.15rem 0}td:before{content:attr(data-label);font-size:.78rem;color:var(--muted)}td:first-child{display:block;font-size:1rem;font-weight:650;margin-bottom:.4rem}td:first-child:before{display:none}td code{width:fit-content;max-width:100%}td:last-child{display:block}td:last-child:before{display:block;margin:.15rem 0}}
+@media print{:root{--paper:white;--ink:#101b20;--muted:#3e5159;--a:#145c6c;--rule:#bdcac7;--tag:#f3f4f2}body{font-size:11pt}header,main,footer{padding-inline:0}nav,footer{display:none}h1{font-size:26pt}h2{font-size:17pt}h1,h2{break-after:avoid}tr{break-inside:avoid}article+article{break-before:page}}
+</style></head><body>
+<header><div class="bar"><div class="brand">Prompt Blueprints</div><div class="edition">Research · December 2026</div></div>
+<nav aria-label="Research notes"><a href="#gemini">Gemini identifiers</a><a href="#studies">What the studies counted</a><a href="gemini-evidence.csv" download>Gemini data ↓</a><a href="report-evidence.csv" download>Study data ↓</a></nav></header><main><article id="gemini"><h1>Two of six reported Gemini model IDs matched Google’s release list</h1>
+<p><strong>Prompt Blueprints · Research note · Checked 23 December 2026</strong></p>
+<p>When Google launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium on December 18</a>, it was tempting to call the November leak confirmed. There’s a problem with that reading. The November photograph showed <code>TIER_HELIUM</code>. The model in <a href="https://docs.cloud.google.com/gemini/platform/models/model-versions">Google Cloud’s release table</a> is <code>gemini-helium</code>. A model with a familiar name tells us very little about the price or entitlement of a subscription.</p>
+<p>We went back through five Prompt Blueprints reports published from October 23 to November 23. We separated six model identifiers from two interface labels and checked the identifiers against Google Cloud’s published list on December 23. <strong>Hydrogen and Neon matched exactly. Carbon appeared without the reported preview suffix. The three remaining strings had no matching row.</strong></p>
+<h2>Two snapshots, two different answers</h2>
+<p>A <a href="https://promptblueprints.tech/leaks/gemini-4-carbon-spotted-in-model-list-beside-gemini-4-flash/">list published in October</a> showed two adjacent strings. One ended in <code>carbon-preview</code>, the other in <code>flash-preview</code>. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/">Google announced Carbon</a> five calendar days after our report. Its Cloud release date came 13 days after that. Somebody writing about when Google named the model and a developer checking when the Cloud version shipped would need two different dates.</p>
+<p>The neighbouring Flash string had no exact match in the table. Nor did Helix, which appeared alongside <a href="https://promptblueprints.tech/leaks/gemini-4-hydrogen-flash-model-ids-seen-in-posted-code/">Hydrogen in a November photograph</a>. Both examples show the risk of treating an entire screenshot as verified because one name later appears in an announcement.</p>
+<table>
+<thead>
+<tr>
+<th>String covered</th>
+<th>Report</th>
+<th>Related announcement</th>
+<th>Cloud release and listed ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="String covered"><code>gemini-4-carbon-preview</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-carbon-spotted-in-model-list-beside-gemini-4-flash/">Oct 23</a></td>
+<td data-label="Related announcement"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/">Oct 28</a></td>
+<td data-label="Cloud release and listed ID">Nov 10 · <code>gemini-4-carbon</code></td>
+</tr>
+<tr>
+<td data-label="String covered"><code>gemini-4-flash-preview</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-carbon-spotted-in-model-list-beside-gemini-4-flash/">Oct 23</a></td>
+<td data-label="Related announcement">Unresolved in this check</td>
+<td data-label="Cloud release and listed ID">No matching row</td>
+</tr>
+<tr>
+<td data-label="String covered"><code>gemini-4-hydrogen</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-hydrogen-flash-model-ids-seen-in-posted-code/">Nov 11</a></td>
+<td data-label="Related announcement"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/">Nov 12</a></td>
+<td data-label="Cloud release and listed ID">Nov 12 · <code>gemini-4-hydrogen</code></td>
+</tr>
+<tr>
+<td data-label="String covered"><code>gemini-4-helix</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-hydrogen-flash-model-ids-seen-in-posted-code/">Nov 11</a></td>
+<td data-label="Related announcement">Unresolved in this check</td>
+<td data-label="Cloud release and listed ID">No matching row</td>
+</tr>
+<tr>
+<td data-label="String covered"><code>gemini-4-neon</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-neon-leak/">Nov 16</a></td>
+<td data-label="Related announcement"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Nov 18</a></td>
+<td data-label="Cloud release and listed ID">Nov 18 · <code>gemini-4-neon</code></td>
+</tr>
+<tr>
+<td data-label="String covered"><code>models/gemini-cobalt-thinking-preview-001</code></td>
+<td data-label="Report"><a href="https://promptblueprints.tech/leaks/gemini-4-cobalt-leak/">Nov 21</a></td>
+<td data-label="Related announcement">Unresolved in this check</td>
+<td data-label="Cloud release and listed ID">No matching row</td>
+</tr>
+</tbody>
+</table>
+<h2>What would settle the subscription question?</h2>
+<p>The November 16 Neon report included a string for a model and a separate <code>NEON</code> tier. The November 23 <a href="https://promptblueprints.tech/leaks/gemini-helium-tier/">Helium story</a> described an interface label without a model ID. The two tier labels stay outside the six-ID comparison. Google’s announcements establish the model names. To verify an entitlement we would look for a <a href="https://gemini.google/subscriptions/">plan description</a>, checkout terms or a support document explaining exactly which accounts qualify.</p>
+<h2>How to check the result</h2>
+<p>This is a retrospective case series of five selected stories, all from 2026. We chose the bare model IDs at issue in each story, including the adjacent Flash and Helix candidates. We excluded already available models cited as background and repeated variants describing reasoning settings. We removed the leading API path <code>models/</code> before comparing identifiers. We kept version numbers and suffixes intact. The comparison uses the model-ID column in <a href="https://docs.cloud.google.com/gemini/platform/models/model-versions">Google Cloud’s lifecycle tables</a> as read on December 23. Other products can expose different IDs and a preview might have existed without appearing in this snapshot.</p>
+<p>The two exact matches establish string equality. They cannot authenticate a screenshot, demonstrate priority over other publications, or estimate how reliable leaks are in general. Our publication dates refer to the dated reporting pages. Some articles have since been updated. We did not have immutable first-publication copies for every claim.</p>
+<p>The <a href="gemini-evidence.csv">eight evidence rows</a> link to the five stories, the source posts those stories cite and the relevant Google announcements. Dates use calendar days. The estimated source-post times use <a href="https://docs.x.com/fundamentals/x-ids">X’s ID format</a> and its <a href="https://github.com/twitter-archive/snowflake/blob/snowflake-2010/src/main/scala/com/twitter/service/snowflake/IdWorker.scala">published timestamp calculation</a>. They date the cited objects only. They do not establish when somebody first observed a change. The same story time repeats when a story covers several strings.</p></article><article id="studies"><h1>What the studies counted</h1>
+<p><strong>Prompt Blueprints · Research notes · Checked 23 December 2026</strong></p>
+<h2>Gestalt won 20 of the 28 votes against human reference designs</h2>
+<p><a href="https://contralabs.com/research/frontier-design-benchmark">Contra Labs’ November study</a> recorded 423 votes involving Gestalt, including contests against other models. Gestalt won 378, or 89.4%. Only 28 of those votes put a Gestalt site directly against a human reference design. Judges preferred Gestalt in 20 of those 28 comparisons, or 71.4%.</p>
+<p>One vote changing sides would move the human-comparison figure by 3.6 percentage points. It would move the overall figure by 0.24 points. That is why a precise headline needs the size of the smaller group. The votes are repeated judgements, and the two groups overlap. Treating them as two independent trials would produce a misleading comparison.</p>
+<p><a href="https://promptblueprints.tech/leaks/gestalt-stealth-model-frontier-design-benchmark/">Read the original coverage and subsequent identification of Gestalt</a> · <a href="https://variant.com/">The team’s statement</a></p>
+<h2>Where ChatGPT’s 96% figure came from</h2>
+<p>In <a href="https://arxiv.org/html/2602.01450v2">section 4.1 of The Algorithmic Self-Portrait</a>, researchers looked for explicit memory commands in the messages associated with 2,050 memory entries. Their pattern matcher found 84. That left <strong>1,966 entries without a detected explicit request</strong>, or 95.9% rounded to one decimal.</p>
+<p>The study involved 80 participants. The percentage describes entries. It cannot tell us the fraction of all ChatGPT users affected, what each participant intended, or how the feature behaves in a newer version. An indirect request may use words outside a pattern matcher’s vocabulary.</p>
+<p><a href="https://promptblueprints.tech/ai-reports/chatgpt-memory-study-what-the-viral-96-figure-actually-measures/">Read the original fact-check</a> · <a href="https://research.tudelft.nl/en/publications/the-algorithmic-self-portrait-deconstructing-memory-in-chatgpt/">Published study record</a></p>
+<h2>Reproduce the numbers</h2>
+<p><a href="report-evidence.csv">Download the four rows</a>. Each percentage is 100 times the numerator divided by its denominator. The ChatGPT complement is 2,050 minus 84. The effect of changing one vote is 100 divided by the relevant vote count. All calculations use published aggregate counts. We did not rerun either study or inspect individual participants’ records.</p></article></main><footer><a href="#gemini">Back to the comparison ↑</a></footer></body></html>
