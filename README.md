@@ -1,6 +1,12 @@
 # Prompt Blueprints research data
 
-**Observations checked on 23 December 2026 · First public release on 23 December 2026**
+**Updated December 26, 2026** · [December research brief](2026-12.md)
+
+- [Early reporting tracker](tracker.md) tracks the outcome of eight Gemini clues, including unresolved names.
+- [Release register](release-register.csv) separates four Google announcement dates from their Cloud release dates. Each record links to the original reporting and both primary sources.
+- [Coding-agent repeatability](same-task-two-runs.md) estimates how far apart two attempts scored. Run `python3 verify-gaps.py` to check all 15 rows offline.
+
+## Original December 23 collection
 
 Two small audits with row-level evidence, source links and an offline arithmetic check. Each result is scoped to the article sample and date shown. This collection was prepared with AI assistance. No screenshots, private analytics, user records or third-party article bodies are included.
 
