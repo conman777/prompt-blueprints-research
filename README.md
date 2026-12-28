@@ -1,9 +1,10 @@
 # Prompt Blueprints research data
 
-**Updated December 26, 2026** · [December research brief](2026-12.md)
+**Updated December 28, 2026** · [December research brief](2026-12.md)
 
 - [Early reporting tracker](tracker.md) tracks the outcome of eight Gemini clues, including unresolved names.
 - [Release register](release-register.csv) separates four Google announcement dates from their Cloud release dates. Each record links to the original reporting and both primary sources.
+- [Listing lifespans](listing-lifespans.md) measures how often new entries in an open model catalogue were deleted within 14 days. Run `python3 verify-listings.py` to check the 140 deletions offline.
 - [Coding-agent repeatability](same-task-two-runs.md) estimates how far apart two attempts scored. Run `python3 verify-gaps.py` to check all 15 rows offline.
 
 ## Original December 23 collection
